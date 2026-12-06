@@ -1,0 +1,5 @@
+Upstream repository: https://github.com/WarEraProjects/api-client-py
+Source archive commit: 972da6dd4b18aeabf6b597b1e8baa1cbf505b88e
+Upstream package version in the supplied pyproject.toml: 0.3.0
+The source is distributed under the MIT License; see LICENSE.
+This local copy is included to pin the API client version inspected for this project.
